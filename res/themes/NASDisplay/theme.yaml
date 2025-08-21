@@ -1,0 +1,171 @@
+---
+author: "Custom NAS Display"
+
+# Font Variables - Easy to change fonts for all metrics
+fonts:
+  # Available font options:
+  # MAIN_FONT: &main_font "jetbrains-mono/JetBrainsMono-Bold.ttf"  # Current default
+  MAIN_FONT: &main_font "roboto/Roboto-Bold.ttf"              # Clean modern
+  # MAIN_FONT: &main_font "generale-mono/GeneraleMonoA.ttf"     # Retro monospace
+  # MAIN_FONT: &main_font "geforce/GeForce-Bold.ttf"           # Gaming style
+  # MAIN_FONT: &main_font "racespace/RACE SPACE REGULAR.otf"   # Racing style
+  # MAIN_FONT: &main_font "comic.ttf"                          # Comic Sans (if available)
+
+display:
+  DISPLAY_ORIENTATION: portrait
+  DISPLAY_RGB_LED: 0, 255, 0
+  DISPLAY_SIZE: 3.5"
+
+static_images:
+  BACKGROUND:
+    PATH: NASBackgroundNew.png
+    X: 0
+    Y: 0
+    WIDTH: 320
+    HEIGHT: 480
+
+STATS:
+  # Disable all PC stats
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 999999  # Disable
+      TEXT:
+        SHOW: False
+      GRAPH:
+        SHOW: False
+    FREQUENCY:
+      INTERVAL: 999999  # Disable
+      TEXT:
+        SHOW: False
+    TEMPERATURE:
+      INTERVAL: 999999  # Disable
+      TEXT:
+        SHOW: False
+  GPU:
+    INTERVAL: 999999  # Disable
+    PERCENTAGE:
+      GRAPH:
+        SHOW: False
+      TEXT:
+        SHOW: False
+    TEMPERATURE:
+      TEXT:
+        SHOW: False
+  MEMORY:
+    INTERVAL: 999999  # Disable
+    VIRTUAL:
+      GRAPH:
+        SHOW: False
+      TEXT:
+        SHOW: False
+    SWAP:
+      GRAPH:
+        SHOW: False
+      TEXT:
+        SHOW: False
+  DISK:
+    INTERVAL: 999999  # Disable
+    USAGE:
+      GRAPH:
+        SHOW: False
+      TEXT:
+        SHOW: False
+  NET:
+    INTERVAL: 999999  # Disable
+    WLO:
+      GRAPH:
+        SHOW: False
+      TEXT:
+        SHOW: False
+    ETH:
+      GRAPH:
+        SHOW: False
+      TEXT:
+        SHOW: False
+  DATE:
+    INTERVAL: 999999  # Disable
+    TEXT:
+      SHOW: False
+  SYSTEM_UPTIME:
+    INTERVAL: 999999  # Disable
+    TEXT:
+      SHOW: False
+  CUSTOM:
+    INTERVAL: 999999  # Disable
+  WEATHER:
+    INTERVAL: 999999  # Disable
+    TEXT:
+      SHOW: False
+  PING:
+    INTERVAL: 999999  # Disable
+    TEXT:
+      SHOW: False
+
+  # NAS Display - Clean and Modern
+  NAS:
+    ENABLED: true  # Re-enabled after upload completion
+    INTERVAL: 900 # 15 minutes
+    CPU:
+      SHOW: true
+      TEXT: "CPU"
+      FONT: *main_font
+      FONT_SIZE: 34
+      FONT_COLOR: [56, 80, 120]
+      X: 20
+      Y: 80
+    RAM:
+      SHOW: true
+      TEXT: "RAM"
+      FONT: *main_font
+      FONT_SIZE: 34
+      FONT_COLOR: [56, 80, 120]
+      X: 20
+      Y: 150
+    STORAGE:
+      SHOW: true
+      TEXT: "Storage"
+      FONT: *main_font
+      FONT_SIZE: 34
+      FONT_COLOR: [56, 80, 120]
+      Y: 210
+    TEMPERATURE:
+      SHOW: true
+      TEXT: "Temp"
+      FONT: *main_font
+      FONT_SIZE: 34
+      FONT_COLOR: [56, 80, 120]
+      X: 20
+      Y: 390
+    HEALTH:
+      SHOW: true
+      TEXT: "Health"
+      FONT: *main_font
+      FONT_SIZE: 34
+      FONT_COLOR: [56, 80, 120]
+      X: 20
+      Y: 330
+    STORAGE_DETAILS:
+      SHOW: true
+      TEXT: "Storage Details"
+      FONT: *main_font
+      FONT_SIZE: 34
+      FONT_COLOR: [56, 80, 120]
+      X: 20
+      Y: 270
+    DISK_COUNT:
+      SHOW: false
+      TEXT: "Disks"
+      FONT: *main_font
+      FONT_SIZE: 30
+      FONT_COLOR: [255, 255, 255]
+      X: 20
+      Y: 380
+    ERROR_TEXT:
+      SHOW: false
+      TEXT: "NAS Error"
+      FONT: *main_font
+      FONT_SIZE: 14
+      FONT_COLOR: [56, 80, 120]
+      BACKGROUND_COLOR: [0, 0, 0]
+      X: 20
+      Y: 360
