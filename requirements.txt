@@ -12,7 +12,7 @@ requests~=2.32.3       # HTTP library
 ping3~=4.0.8           # ICMP ping implementation using raw socket
 python-dotenv~=1.0.0   # Environment variable management
 pyinstaller~=6.13.0    # bundles a Python application and all its dependencies into a single package
-Pillow~=11.2.1         # Image generation
+Pillow~=12.0.0         # Image generation
 
 # Efficient image serialization
 numpy~=2.0.2; python_version < "3.10"  # For Python 3.9, only numpy 2.0.x is supported as 2.1 only supports Python >=3.10
