@@ -11,7 +11,7 @@ uptime~=3.0.1          # For System Uptime
 requests~=2.32.3       # HTTP library
 ping3~=4.0.8           # ICMP ping implementation using raw socket
 python-dotenv~=1.0.0   # Environment variable management
-pyinstaller~=6.13.0    # bundles a Python application and all its dependencies into a single package
+pyinstaller~=6.18.0    # bundles a Python application and all its dependencies into a single package
 Pillow~=11.2.1         # Image generation
 
 # Efficient image serialization
